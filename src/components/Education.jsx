@@ -41,7 +41,7 @@ function Education() {
               <p className="mt-3 text-sm font-medium text-zinc-600 dark:text-zinc-400">
                 CGPA:&nbsp;
                 <span className="text-zinc-900 dark:text-zinc-200">
-                  3.65 / 4.0
+                  3.60 / 4.00
                 </span>
               </p>
             </div>
